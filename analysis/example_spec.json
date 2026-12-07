@@ -1,0 +1,73 @@
+{
+  "study": {
+    "baseline": "PRESS-A",
+    "candidate": "PRESS-B",
+    "bands": [
+      {"code": "G36-40", "min_g": 36, "max_g": 40},
+      {"code": "G41-45", "min_g": 41, "max_g": 45}
+    ]
+  },
+  "press_readings": [
+    {"band": "G36-40", "arm": "baseline",  "total": 8, "stuck": 4},
+    {"band": "G36-40", "arm": "candidate", "total": 8, "stuck": 1},
+    {"band": "G41-45", "arm": "baseline",  "total": 8, "stuck": 5},
+    {"band": "G41-45", "arm": "candidate", "total": 8, "stuck": 2}
+  ],
+  "blind_pairs": [
+    {
+      "pair": "P1",
+      "trays": [
+        {"tray": "P1-X", "pieces": [
+          {"mass_g": 36, "stuck": true},
+          {"mass_g": 38, "stuck": true},
+          {"mass_g": 39, "stuck": false},
+          {"mass_g": 40, "stuck": true}
+        ]},
+        {"tray": "P1-Y", "pieces": [
+          {"mass_g": 37, "stuck": false},
+          {"mass_g": 38, "stuck": false},
+          {"mass_g": 40, "stuck": false},
+          {"mass_g": 36, "stuck": true}
+        ]}
+      ]
+    },
+    {
+      "pair": "P2",
+      "trays": [
+        {"tray": "P2-X", "pieces": [
+          {"mass_g": 41, "stuck": true},
+          {"mass_g": 43, "stuck": false},
+          {"mass_g": 44, "stuck": true},
+          {"mass_g": 42, "stuck": false},
+          {"mass_g": 45, "stuck": true},
+          {"mass_g": 41, "stuck": false}
+        ]},
+        {"tray": "P2-Y", "pieces": [
+          {"mass_g": 42, "stuck": false},
+          {"mass_g": 44, "stuck": false},
+          {"mass_g": 45, "stuck": true},
+          {"mass_g": 43, "stuck": false},
+          {"mass_g": 41, "stuck": false},
+          {"mass_g": 45, "stuck": false}
+        ]}
+      ]
+    },
+    {
+      "pair": "P3",
+      "trays": [
+        {"tray": "P3-X", "pieces": [
+          {"mass_g": 37, "stuck": false},
+          {"mass_g": 42, "stuck": true},
+          {"mass_g": 39, "stuck": false},
+          {"mass_g": 44, "stuck": false}
+        ]},
+        {"tray": "P3-Y", "pieces": [
+          {"mass_g": 38, "stuck": true},
+          {"mass_g": 43, "stuck": false},
+          {"mass_g": 40, "stuck": false},
+          {"mass_g": 41, "stuck": true}
+        ]}
+      ]
+    }
+  ]
+}
